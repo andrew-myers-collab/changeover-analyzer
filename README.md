@@ -1,5 +1,7 @@
 # changeover-analyzer
 
+[![ci](https://github.com/andrew-myers-collab/changeover-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/changeover-analyzer/actions/workflows/ci.yml)
+
 A changeover is often logged as one total number, so nobody can see which steps run while the line is stopped, which of them could run before the stop, and which product pairs cost the most. This tool reads an event log and a step log. It splits every step into internal time (line stopped) and external time (line running), lists internal steps that are candidates to move outside the stop, ranks the loss per product pair as a Pareto list, and compares a "before" period with an "after" period. Python 3.12 or newer, standard library only.
 
 ## Quick start
